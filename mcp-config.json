@@ -1,0 +1,13 @@
+{
+  "$schema": "https://glama.ai/mcp/schemas/connector.json",
+  "mcpServers": {
+    "kisvana-atelier": {
+      "url": "https://kisvana.com/api/mcp",
+      "transport": "streamable-http",
+      "auth": "none",
+      "llmsTxt": "https://kisvana.com/llms.txt",
+      "llmsFullTxt": "https://kisvana.com/llms-full.txt",
+      "baziCompass": "https://kisvana.com/pages/reading"
+    }
+  }
+}
